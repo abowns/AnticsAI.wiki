@@ -14,5 +14,6 @@ Run the file 'game.py' with your python 2.7.10 interpreter that has pygame insta
 A game GUI will pop up. You can do human vs AI, AI vs AI, or Tournament mode (lets you simulate as many games as you want). 
 
 Thanks for checking this out!
+
 -Alex
 
